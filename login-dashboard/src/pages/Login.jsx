@@ -3,7 +3,7 @@ import axios from "../api/axios";
 import "./login.css";
 import { useNavigate } from "react-router-dom";
 
-// update login page
+// update halaman login
 
 const Login = () => {
   const [username, setUsername] = useState("");
